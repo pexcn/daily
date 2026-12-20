@@ -1,5 +1,5 @@
-udp://tracker.opentrackr.org:1337/announce
 udp://open.stealth.si:80/announce
+udp://tracker.opentrackr.org:1337/announce
 udp://tracker.torrent.eu.org:451/announce
 udp://open.demonii.com:1337/announce
 udp://open.tracker.cl:1337/announce
@@ -8,11 +8,11 @@ udp://tracker.qu.ax:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.theoks.net:6969/announce
 udp://tracker.corpscorp.online:80/announce
-udp://tracker.bittor.pw:1337/announce
 udp://tracker.startwork.cv:1337/announce
-http://tracker.dler.com:6969/announce
+udp://tracker.bittor.pw:1337/announce
 udp://tracker.dler.org:6969/announce
 http://tracker2.dler.org:80/announce
+http://tracker.dler.com:6969/announce
 udp://explodie.org:6969/announce
 udp://tracker.t-rb.org:6969/announce
 udp://tracker.ixuexi.click:6969/announce
@@ -35,6 +35,7 @@ https://1.tracker.eu.org:443/announce
 https://1337.abcvg.info:443/announce
 https://t.213891.xyz:443/announce
 https://tr.abiir.top:443/announce
+https://tr.burnabyhighstar.com:443/announce
 https://tracker.7471.top:443/announce
 https://tracker.augrains.com:443/announce
 https://tracker.foreverpirates.co:443/announce
