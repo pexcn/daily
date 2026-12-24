@@ -1,5 +1,5 @@
-udp://open.stealth.si:80/announce
 udp://tracker.opentrackr.org:1337/announce
+udp://open.stealth.si:80/announce
 udp://tracker.torrent.eu.org:451/announce
 udp://open.demonii.com:1337/announce
 udp://open.tracker.cl:1337/announce
@@ -34,10 +34,10 @@ https://1.tracker.eu.org:443/announce
 https://1337.abcvg.info:443/announce
 https://t.213891.xyz:443/announce
 https://tr.abiir.top:443/announce
-https://tr.abir.ga:443/announce
 https://tracker.7471.top:443/announce
 https://tracker.augrains.com:443/announce
 https://tracker.foreverpirates.co:443/announce
+https://tracker.jdx3.org:443/announce
 https://tracker.kuroy.me:443/announce
 https://tracker.pmman.tech:443/announce
 https://tracker.qingwapt.org:443/announce
@@ -71,6 +71,7 @@ udp://tracker.dler.com:6969/announce
 udp://tracker.ducks.party:1984/announce
 udp://tracker.evergarden.uk:1914/announce
 udp://tracker.fastpeer.top:6969/announce
+udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 udp://tracker.nyaa.net:6969/announce
 udp://tracker.nyaa.vc:6969/announce
