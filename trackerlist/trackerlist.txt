@@ -106,6 +106,7 @@ https://1.tracker.eu.org:443/announce
 https://1337.abcvg.info:443/announce
 https://tr.abiir.top:443/announce
 https://tr.abir.ga:443/announce
+https://tracker.enitin.xyz:443/announce
 https://tracker.jdx3.org:443/announce
 https://tracker.kuroy.me:443/announce
 https://tracker.qingwapt.org:443/announce
@@ -126,13 +127,12 @@ udp://retracker.hotplug.ru:2710/announce
 udp://stairs.lat:6969/announce
 udp://su-data.com:6969/announce
 udp://t1.torrentstream.org:2710/announce
-udp://tr.btube3.com:2010/announce
 udp://tracker.cyberia.is:6969/announce
 udp://tracker.dler.com:6969/announce
 udp://tracker.fastpeer.top:6969/announce
-udp://tracker.iperson.xyz:6969/announce
 udp://tracker.openface.co:6969/announce
 udp://tracker.skyts.net:6969/announce
+udp://tracker.swarm.vrma.dev:6969/announce
 udp://tracker.transfur.org:6969/announce
 udp://tracker.willy.pro:6969/announce
 udp://tracker1.itzmx.com:8080/announce
